@@ -550,8 +550,8 @@ const ALL_SAT_DATA = [
     "reiwa_year": "令和8年",
     "era_year": "令和8年",
     "month": 11,
-    "date_raw": "11月1日～22日",
-    "date_calc_raw": "11月1日～22日",
+    "date_raw": "11月1日～29日",
+    "date_calc_raw": "11月1日～29日",
     "date_type": "期間",
     "excluded_dates": [],
     "time_raw": "14:50 UTC(P089)",
@@ -560,7 +560,7 @@ const ALL_SAT_DATA = [
     "reg": "O",
     "event_jp": "衛星メンテナンス",
     "memo": "",
-    "event_count": 22,
+    "event_count": 29,
     "affected_dates": [
       1,
       2,
@@ -583,12 +583,19 @@ const ALL_SAT_DATA = [
       19,
       20,
       21,
-      22
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
     ],
     "event_tw": "衛星例行維護",
     "memo_tw": "",
     "record_type": "event",
-    "observation_count": 22,
+    "observation_count": 29,
     "time_type": "point",
     "affected_dates_iso": [
       "2026-11-01",
@@ -612,7 +619,14 @@ const ALL_SAT_DATA = [
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
     ],
     "start_utc": "2026-11-01T14:50:00Z",
     "start_p_code": "P089",
@@ -621,13 +635,13 @@ const ALL_SAT_DATA = [
     "categories": [
       "pause"
     ],
-    "id": "H9-history-7917522b9a4fff1d",
+    "id": "H9-history-540e6575e6c21e51",
     "sources": [
       {
         "kind": "pause_history",
         "url": "https://www.data.jma.go.jp/mscweb/ja/oper/opr_pause_H9.html",
         "section": "pause",
-        "date_raw": "11月1日～22日",
+        "date_raw": "11月1日～29日",
         "time_raw": "14:50 UTC(P089)",
         "description_jp": "衛星メンテナンス",
         "time_role": "observation",
@@ -647,7 +661,7 @@ const ALL_SAT_DATA = [
     "products": [],
     "service_intervals": [],
     "attachments": [],
-    "covered_slot_count": 22,
+    "covered_slot_count": 29,
     "translation_status": "translated",
     "change_count": 0,
     "notice_count": 0,
@@ -660,8 +674,8 @@ const ALL_SAT_DATA = [
     "reiwa_year": "令和8年",
     "era_year": "令和8年",
     "month": 11,
-    "date_raw": "11月1日～22日",
-    "date_calc_raw": "11月1日～22日",
+    "date_raw": "11月1日～29日",
+    "date_calc_raw": "11月1日～29日",
     "date_type": "期間",
     "excluded_dates": [],
     "time_raw": "02:50 UTC(P017)",
@@ -670,7 +684,7 @@ const ALL_SAT_DATA = [
     "reg": "O",
     "event_jp": "衛星メンテナンス",
     "memo": "",
-    "event_count": 22,
+    "event_count": 29,
     "affected_dates": [
       1,
       2,
@@ -693,12 +707,19 @@ const ALL_SAT_DATA = [
       19,
       20,
       21,
-      22
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
     ],
     "event_tw": "衛星例行維護",
     "memo_tw": "",
     "record_type": "event",
-    "observation_count": 22,
+    "observation_count": 29,
     "time_type": "point",
     "affected_dates_iso": [
       "2026-11-01",
@@ -722,7 +743,14 @@ const ALL_SAT_DATA = [
       "2026-11-19",
       "2026-11-20",
       "2026-11-21",
-      "2026-11-22"
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
     ],
     "start_utc": "2026-11-01T02:50:00Z",
     "start_p_code": "P017",
@@ -731,13 +759,13 @@ const ALL_SAT_DATA = [
     "categories": [
       "pause"
     ],
-    "id": "H9-history-cabe1502ca4c03d4",
+    "id": "H9-history-a23efa37bf98141c",
     "sources": [
       {
         "kind": "pause_history",
         "url": "https://www.data.jma.go.jp/mscweb/ja/oper/opr_pause_H9.html",
         "section": "pause",
-        "date_raw": "11月1日～22日",
+        "date_raw": "11月1日～29日",
         "time_raw": "02:50 UTC(P017)",
         "description_jp": "衛星メンテナンス",
         "time_role": "observation",
@@ -757,7 +785,7 @@ const ALL_SAT_DATA = [
     "products": [],
     "service_intervals": [],
     "attachments": [],
-    "covered_slot_count": 22,
+    "covered_slot_count": 29,
     "translation_status": "translated",
     "change_count": 0,
     "notice_count": 0,
@@ -125560,5 +125588,5 @@ const ALL_SAT_DATA = [
     "title_tw": "衛星例行維護"
   }
 ];
-const LAST_UPDATED = '2026-11-16 15:23:53';
+const LAST_UPDATED = '2026-11-23 16:20:56';
 const SOURCE_STATS = [{"satellite": "H9", "kind": "pause_history", "url": "https://www.data.jma.go.jp/mscweb/ja/oper/opr_pause_H9.html", "records": 509}, {"satellite": "H9", "kind": "event_log", "url": "https://www.data.jma.go.jp/mscweb/ja/oper/event_H9.html", "records": 31}, {"satellite": "H8", "kind": "pause_history", "url": "https://www.data.jma.go.jp/mscweb/ja/oper/opr_pause_H8.html", "records": 975}, {"satellite": "H8", "kind": "event_log", "url": "https://www.data.jma.go.jp/mscweb/ja/oper/event_H8.html", "records": 82}];
